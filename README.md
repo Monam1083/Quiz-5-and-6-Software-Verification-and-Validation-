@@ -1,6 +1,6 @@
 # Security Validation and Compliance Engineering
 
-This repository contains the implementation and documentation for **Security Validation and Compliance Engineering**. The project demonstrates validation criteria development, continuous validation automation using GitHub Actions, security validation using OWASP ZAP, and compliance evidence management for audit readiness.
+This repository contains the implementation and documentation for **software verification and validation*. The project demonstrates validation criteria development, continuous validation automation using GitHub Actions, security validation using OWASP ZAP, and compliance evidence management for audit readiness.
 
 ## Project Objectives
 
@@ -126,4 +126,4 @@ By completing this project, the following concepts are demonstrated:
 
 ---
 
-This repository demonstrates a practical implementation of **Security Valida
+This repository demonstrates a practical implementation of **Security Validation and verification
